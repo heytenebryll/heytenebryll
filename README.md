@@ -16,7 +16,6 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 - Bu altyapının altında yer alan **Ceddar** Minecraft sunucusunu geliştiriyor; **Java** ile Minecraft eklentileri (plugin) ve **Discord botları** yazıyorum.
 - Web ve backend tarafında **Node.js** ve **Express** kullanarak hızlı, modüler servisler geliştiriyorum.
 - Verilerimi **PostgreSQL** ile büyütüyor, daha hafif ve taşınabilir yapılarda **SQLite** tercih ediyorum.
-- 
 <br clear="right" />
 
 ---
