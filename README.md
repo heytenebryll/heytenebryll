@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:0ea5e9&height=190&section=header&text=Tenebryll&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Fateh%20Cabbarl%C4%B1&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Tenebryll Banner" />
 
-<img src="https://img.shields.io/badge/Interflex_One-0ea5e9?style=flat&logo=rocket&logoColor=white" alt="Interflex One" />
-<br />
-<img src="https://img.shields.io/badge/Ceddar-Minecraft_Sunucusu-7c3aed?style=flat&logo=serverfault&logoColor=white" alt="Ceddar" />
-
 </div>
 
 <br />
