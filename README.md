@@ -1,11 +1,8 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:0ea5e9&height=190&section=header&text=Tenebryll&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Fateh%20Cabbarl%C4%B1&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Tenebryll Banner" />
-
 </div>
 
 <br />
-
 <img align="right" width="280" alt="desktop" src="https://github.com/user-attachments/assets/047ab3a0-4ef2-4341-8028-a7f27dda3d2b" />
 
 ### Hakkımda
@@ -16,7 +13,6 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 - Bu altyapının altında yer alan **Ceddar** Minecraft sunucusunu geliştiriyor; **Java** ile Minecraft eklentileri (plugin) ve **Discord botları** yazıyorum.
 - Web ve backend tarafında **Node.js** ve **Express** kullanarak hızlı, modüler servisler geliştiriyorum.
 - Verilerimi **PostgreSQL** ile büyütüyor, daha hafif ve taşınabilir yapılarda **SQLite** tercih ediyorum.
-
 <br clear="right" />
 
 ---
