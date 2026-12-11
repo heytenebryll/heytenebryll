@@ -24,9 +24,7 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 
 <div align="center">
   
-![Tech Stack](https://skillicons.dev/icons?i=java,nodejs,express)
-![Tech Stack](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,vue,vite)
-![Tech Stack](https://skillicons.dev/icons?i=postgres,sqlite)
+![Tech Stack](https://skillicons.dev/icons?i=java,nodejs,express,html,css,tailwind,js,ts,react,vue,vite,postgres,sqlite&perline=7)
 
 </div>
 
