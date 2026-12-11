@@ -10,7 +10,7 @@
 
 <br />
 
-<img align="right" width="280" alt="desktop" src="https://github.com/user-attachments/assets/999a8616-7bff-4998-bffd-208a571011b4" />
+<img align="right" width="280" alt="desktop" src="https://github.com/user-attachments/assets/desktop.png" /> />
 
 ### Hakkımda
 
