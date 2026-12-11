@@ -53,14 +53,6 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 
 ---
 
-### Hedeflerim
-
-- [ ] **Interflex One** altyapısını ve **Ceddar** Minecraft sunucusunu daha da büyütmek
-- [ ] Açık kaynak projelere daha fazla katkıda bulunmak
-- [ ] Backend mimarisi, yüksek performanslı sunucu yapıları ve sistem tasarımı konusunda derinleşmek
-
----
-
 <div align="center">
 
 <a href="mailto:tbr.tenebryll@gmail.com">
