@@ -35,7 +35,7 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 | :--- | :--- |
 | **Frontend** | HTML5 · CSS3 · JavaScript |
 | **Backend** | Node.js · Express |
-| **Plugin & Bot** | Java (Minecraft) · Discord Botları |
+| **Plugin & Bot** | Java |
 | **Veritabanı** | SQLite · PostgreSQL |
 
 ---
