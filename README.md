@@ -13,7 +13,7 @@
 Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. İhtiyaca göre arayüzden veritabanına, özel oyun eklentilerinden otomasyon botlarına kadar uçtan uca çalışan sistemler kurmayı seviyorum.
 
 - **Interflex One** bünyesinde projelerimi, sunucu altyapılarımı ve dijital çözümlerimi geliştiriyorum.
-- Bu altyapının altında yer alan **Ceddar** Minecraft sunucusunu geliştiriyor; **Java** ile Minecraft eklentileri (plugin) ve **Discord botları** yazıyorum.
+- Bu altyapının altında yer alan **PeakWorld** Minecraft sunucusunu geliştiriyor; **Java** ile Minecraft eklentileri (plugin) ve **Discord botları** yazıyorum.
 - Web ve backend tarafında **Node.js** ve **Express** kullanarak hızlı, modüler servisler geliştiriyorum.
 - Verilerimi **PostgreSQL** ile büyütüyor, daha hafif ve taşınabilir yapılarda **SQLite** tercih ediyorum.
 <br clear="right" />
@@ -44,8 +44,8 @@ Web, backend, Discord botları ve oyun sunucusu ekosistemleri geliştiriyorum. �
 | Proje | Ne Geliştiriyorum? |
 | :--- | :--- |
 | **Interflex One** | Projelerimi, sunucu sistemlerimi ve dijital çözümlerimi bir araya getiren ana altyapım |
-| **Ceddar** | Interflex One altyapısı altında çalışan Minecraft sunucusu; özel oyun mekanikleri, sunucu optimizasyonu ve topluluk deneyimi |
-| **Plugin & Discord Botları** | Ceddar ve sunucu ekosistemleri için geliştirilen özel Java eklentileri ile entegre Discord botları |
+| **PeakWorld** | Interflex One altyapısı altında çalışan Minecraft sunucusu; özel oyun mekanikleri, sunucu optimizasyonu ve topluluk deneyimi |
+| **Plugin & Discord Botları** | PeakWorld ve sunucu ekosistemleri için geliştirilen özel Java eklentileri ile entegre Discord botları |
 | **Backend API'leri** | Web projeleri ve sistemler arası iletişim için kimlik doğrulamalı, ölçeklenebilir REST servisleri |
 
 > 💡 Tüm açık projelerim için [repolarıma](https://github.com/heytenebryll?tab=repositories) göz atabilirsin.
